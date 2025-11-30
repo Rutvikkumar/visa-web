@@ -3,7 +3,9 @@ import React, { useEffect, useState } from "react";
 export default function ThemeToggle() {
   const [dark, setDark] = useState(() => {
     const saved = localStorage.getItem("theme");
-    return saved ? saved === "dark" : false;
+
+    // Default = dark mode
+    return saved ? saved === "dark" : true;
   });
 
   useEffect(() => {
