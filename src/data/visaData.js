@@ -1,0 +1,32 @@
+export const visas = [
+  {
+    id: 1,
+    slug: "study-visa",
+    title: "Study Visa",
+    short: "Study abroad help",
+    countries: ["USA", "UK", "Canada"],
+    requirements: ["Passport", "Letter", "Funds"],
+    processingTime: "4-12 wks",
+    fees: "Varies",
+  },
+  {
+    id: 2,
+    slug: "work-visa",
+    title: "Work Visa",
+    short: "Work abroad",
+    countries: ["Canada", "Germany"],
+    requirements: ["Job Offer", "CV"],
+    processingTime: "2-6 months",
+    fees: "Varies",
+  },
+  {
+    id: 3,
+    slug: "tourist-visa",
+    title: "Tourist Visa",
+    short: "Short visit",
+    countries: ["Schengen", "USA"],
+    requirements: ["Passport", "Photos"],
+    processingTime: "1-4 wks",
+    fees: "Varies",
+  },
+];
